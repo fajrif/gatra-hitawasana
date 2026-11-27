@@ -3,7 +3,8 @@
 import type React from "react"
 import { PageBanner } from "@/components/ui/page-banner"
 import { AnimatedDiv } from "@/components/ui/animated-div"
-import { Mail, Phone, MapPin, Clock } from "lucide-react"
+import { Mail, MapPin, Clock } from "lucide-react"
+import { WhatsAppLogo } from "@/components/ui/custom-icons"
 import { useState } from "react"
 import { motion } from "framer-motion"
 import { StatsSection } from "@/components/stats-section"
@@ -121,11 +122,16 @@ export default function ContactPage() {
 
                   <div className="flex items-start gap-4 p-4 rounded-xl border border-white/20 bg-[rgba(231,236,235,0.08)] backdrop-blur hover:border-white/50">
                     <div className="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center shrink-0">
-                      <Phone className="text-white/70" size={20} />
+                      <WhatsAppLogo width={20} height={20} className="text-white/70" />
                     </div>
                     <div>
-                      <div className="text-white font-medium text-sm mb-1">Telepon</div>
-                      <a href="tel:+6281110127970" className="text-white/80 font-light hover:text-white/80 transition-colors">
+                      <div className="text-white font-medium text-sm mb-1">WhatsApp</div>
+                      <a
+                        href="https://wa.me/6281110127970"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-white/80 font-light hover:text-white transition-colors"
+                      >
                         +62 811 1012 7970
                       </a>
                     </div>
