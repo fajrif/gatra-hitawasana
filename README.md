@@ -45,10 +45,10 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
    ```
 
 2. **Configure `.env`:**
-   - **Supabase Connection Strings:**
+   - **Neon Connection Strings:**
      - `DATABASE_URL`: Transaction pooler connection (port 6543)
      - `DIRECT_DATABASE_URL`: Direct connection for migrations (port 5432)
-     - Get both from your Supabase project settings → Database → Connection string
+     - Get both from your Neon project settings → Database → Connection string
    - Generate and add `NEXTAUTH_SECRET`: `openssl rand -base64 32`
 
 3. **Setup database:**

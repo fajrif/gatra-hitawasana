@@ -2,6 +2,7 @@ import { NeuralNetworkBackground } from "@/components/ui/neural-network-backgrou
 import { AnimatedHeroContent } from "@/components/ui/animated-hero-content"
 import { ClientsCloud } from "@/components/clients-cloud"
 import { ClientPrimary } from "@/components/client-primary"
+import { SmartboardSection } from "@/components/smartboard-section"
 import { AnimatedDiv } from "@/components/ui/animated-div"
 import { ServicesSection } from "@/components/services-section"
 import { StatsSection } from "@/components/stats-section"
@@ -76,6 +77,9 @@ export default function Home() {
         </AnimatedDiv>
         <AnimatedDiv id="primary-clients-section-div" className="container mx-auto py-15" delay={0.2}>
           <ClientPrimary />
+        </AnimatedDiv>
+        <AnimatedDiv id="smartboard-section-div" className="container mx-auto pb-15" delay={0.25}>
+          <SmartboardSection />
         </AnimatedDiv>
       </section>
 

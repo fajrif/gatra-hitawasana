@@ -117,9 +117,30 @@ export function Footer() {
                   +62 811 1012 7970
                 </a>
               </li>
-              <li className="flex items-center gap-2">
-                <a href="https://www.linkedin.com/in/maratul-khoerul-ummah-s-h-895ab5261/" className="text-gray-300 hover:text-white transition-colors">
+              <li className="flex items-center gap-4">
+                <a
+                  href="https://www.linkedin.com/company/gatra-hita-wasana"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="PT Gatra Hita Wasana di LinkedIn"
+                  className="text-gray-300 hover:text-white transition-colors"
+                >
                   <LinkedInLogo width={30} height={30} />
+                </a>
+                <a
+                  href="https://glints.com/id/companies/pt-gatra-hita-wasana/6b43c4b4-3dc4-40a9-a0a9-7a00e3f03bb3"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Lowongan PT Gatra Hita Wasana di Glints"
+                  className="text-gray-300 hover:text-white transition-colors"
+                >
+                  <Image
+                    src="/images/glints-logo.png"
+                    alt="Glints"
+                    width={113}
+                    height={88}
+                    className="h-7 w-auto object-contain"
+                  />
                 </a>
               </li>
             </ul>
